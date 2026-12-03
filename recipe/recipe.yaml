@@ -21,7 +21,7 @@ source:
       - python_development_module.patch
 
 build:
-  number: 7
+  number: 8
 
 outputs:
   - package:
