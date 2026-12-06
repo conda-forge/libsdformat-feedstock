@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   repo_name: sdformat
-  version: 15.3.0
+  version: 15.5.0
   major_version: "15"
   name: ${{ repo_name + major_version }}
   cxx_name: ${{ "lib" + name }}
@@ -14,14 +14,10 @@ recipe:
 
 source:
   - url: https://github.com/osrf/sdformat/archive/sdformat${{ major_version }}_${{ version }}.tar.gz
-    sha256: b187da7a21a6e0f5e2a45f6b4026a1a69fd39e3f50de26f028313595a1c10cfd
-    patches:
-      # Python >=3.15 on conda-forge does not ship libpython in host,
-      # so only request the Development.Module component
-      - python_development_module.patch
+    sha256: 4d9cd746115dba3a9dba054ea361d3b9d912a2292a9f2f39a76659c046fb39e2
 
 build:
-  number: 7
+  number: 0
 
 outputs:
   - package:
@@ -86,7 +82,7 @@ outputs:
         - ${{ compiler('cxx') }}
         - ninja
         - cmake
-        - pkg-config
+        - pkgconf
         - if: build_platform != target_platform
           then:
             - python
