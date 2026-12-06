@@ -86,7 +86,7 @@ outputs:
         - ${{ compiler('cxx') }}
         - ninja
         - cmake
-        - pkg-config
+        - pkgconf
         - if: build_platform != target_platform
           then:
             - python
