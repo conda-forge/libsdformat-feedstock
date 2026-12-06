@@ -152,7 +152,5 @@ about:
 extra:
   recipe-maintainers:
     - seanyen
-    - j-rivero
+    - conda-forge/gz-sim
     - conda-forge/ros-core
-    - Tobias-Fischer
-    - traversaro
